@@ -31,10 +31,6 @@ def home():
 # Used to receive and process new student registration data.
 @app.post("/students")
 def register_student(student: Student):
-
-    # 'student' contains the validated request body.
-    # Return a success message along with the student details.
-    # FastAPI automatically serializes the Pydantic model into JSON.
     return {
         "message": "Student registered successfully",  # 'student' contains the validated request body.
         "student": student                             # Return a success message along with the student details.
