@@ -4,8 +4,8 @@ import importlib
 app = FastAPI()
 
 # Import modules with numeric filenames
-students = importlib.import_module("8_students")
-teachers = importlib.import_module("8_teachers")
+students = importlib.import_module("9_students")
+teachers = importlib.import_module("9_teachers")
 
 # Register student router
 app.include_router(
